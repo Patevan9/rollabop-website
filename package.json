@@ -1,7 +1,7 @@
 {
   "name": "rollabop-website",
   "private": true,
-  "description": "Official website for Rollabop, a game by Lippy Robotics Labs.",
+  "description": "Official website for Rollabop, a game by Lippy Tech Labs.",
   "type": "module",
   "scripts": {
     "start": "eleventy --serve",

@@ -24,11 +24,11 @@
   },
   "lippyLogo": {
     "src": "",
-    "alt": "Lippy Robotics Labs",
+    "alt": "Lippy Tech Labs",
     "width": 0,
     "height": 0,
     "placeholder": true,
-    "note": "Official Lippy Robotics Labs logo (SVG preferred). Until supplied, the name is set in text."
+    "note": "Official Lippy Tech Labs logo (SVG preferred). Until supplied, the name is set in text."
   },
   "appIcon": {
     "src": "/assets/icons/app-icon-512.png",

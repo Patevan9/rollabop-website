@@ -1,6 +1,6 @@
 # Rollabop website
 
-The official website for **Rollabop**, a game by Lippy Robotics Labs.
+The official website for **Rollabop**, a game by Lippy Tech Labs.
 
 Live at **https://lippyroboticslabs.com/rollabop-website/** (the old address patevan9.github.io/rollabop-website/ redirects there).
 

@@ -1,7 +1,7 @@
 {
   "_readme": "Words and diagrams used on the Home and How to Play pages. Edit text freely. Diagram coordinates are in ball-widths: x from the left, y from the floor. Ball states: 'held', 'from' (where a ball came from), 'match', 'fall', 'touch', 'hint'. A 'tag' marks something as not final: e.g. 'Planned', 'In design', 'Later'.",
   "hero": {
-    "eyebrow": "A game by Lippy Robotics Labs",
+    "eyebrow": "A game by Lippy Tech Labs",
     "headline": "The physical pile is the puzzle.",
     "body": "Reach into a living pile of balls, rearrange it under gravity, build larger matches, and discover the move that changes everything.",
     "secondaryLabel": "See how it plays",
@@ -488,13 +488,13 @@
   },
   "studio": {
     "eyebrow": "The studio",
-    "text": "Rollabop is created by Lippy Robotics Labs, an independent studio exploring tactile games, local AI, robotics and technology.",
+    "text": "Rollabop is created by Lippy Tech Labs, an independent studio exploring tactile games, local AI, robotics and technology.",
     "story": {
       "_note": "Patrick's own words, shown on the About page. Paragraphs appear in order; the one marked \"highlight\": true is set larger as a pull quote.",
-      "title": "The story behind Lippy Robotics Labs",
+      "title": "The story behind Lippy Tech Labs",
       "paragraphs": [
         {
-          "text": "Lippy Robotics Labs began at home, not in a corporate office."
+          "text": "Lippy Tech Labs began at home, not in a corporate office."
         },
         {
           "text": "I'm Patrick Lippy. I'm not a professional programmer. I started building with AI, robotics and spare hardware because the technology I wanted to experience was often simply too expensive for our family."
@@ -503,7 +503,7 @@
           "text": "My first major project began with an inexpensive robot kit and a repurposed Samsung phone. With help from AI collaborators, an experiment slowly became something real — something my wife, my son and I could actually use, test and care about."
         },
         {
-          "text": "That experience shaped Lippy Robotics Labs."
+          "text": "That experience shaped Lippy Tech Labs."
         },
         {
           "text": "The goal is simple: build technology that feels thoughtful, useful and accessible without treating people like wallets.",
@@ -516,7 +516,7 @@
           "text": "It's a game designed to be beautiful and satisfying, but also fair. No surprise ads. No artificial frustration designed to force a purchase. Players should be able to enjoy and complete the game without spending money, while those who want to support its development can choose to do so."
         },
         {
-          "text": "Lippy Robotics Labs is still small. Rollabop is being built and tested with my family, one level at a time."
+          "text": "Lippy Tech Labs is still small. Rollabop is being built and tested with my family, one level at a time."
         },
         {
           "text": "And that's exactly how I want it."

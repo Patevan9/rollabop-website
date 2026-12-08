@@ -12,7 +12,7 @@ To add a real asset:
 | Slot | Folder | Format & size | Currently shows |
 |------|--------|---------------|-----------------|
 | `rollabopLogo` | `src/assets/brand/` | ✅ **Done**: official transparent master, served as 480/960/1280px WebP | Official wordmark |
-| `lippyLogo` | `src/assets/brand/` | SVG preferred, or transparent PNG | "Lippy Robotics Labs" in text |
+| `lippyLogo` | `src/assets/brand/` | SVG preferred, or transparent PNG | "Lippy Tech Labs" in text |
 | `appIcon` | `src/assets/icons/` | ✅ **Done**: framed Galaxy Ball icon, 512px, transparent corners | Link previews; 180px version for phone home screens |
 | `favicon` | `src/assets/icons/` | ✅ **Done**: Galaxy Ball cut out as a circle, 32/48/192px | Browser tab icon |
 | `galaxyBall` | `src/assets/galaxy/` | ✅ **Done**: official Galaxy Ball art, cut out as a circle, 480/900px WebP | Galaxy Balls section |

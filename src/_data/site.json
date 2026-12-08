@@ -2,8 +2,8 @@
   "_readme": "Site-wide settings. Edit values here; no design changes needed. Empty strings mean 'not set yet' and the site hides or softens that item automatically.",
 
   "name": "Rollabop",
-  "studio": "Lippy Robotics Labs",
-  "attribution": "A game by Lippy Robotics Labs",
+  "studio": "Lippy Tech Labs",
+  "attribution": "A game by Lippy Tech Labs",
   "tagline": "The physical pile is the puzzle.",
   "description": "Rollabop is a physics puzzle game for Android. Reach into a living pile of balls, rearrange it under gravity, build larger matches, and discover the move that changes everything.",
   "copyrightYear": 2026,
@@ -21,7 +21,7 @@
   "version": "",
   "_version_note": "Current game version, e.g. 1.0.0. Leave empty before release; the About page then says 'Not yet released'.",
 
-  "supportEmail": "lippyroboticslabs@gmail.com",
+  "supportEmail": "lippytechlabs@gmail.com",
   "_supportEmail_note": "Official support address. Leave empty until you have one; the Support page then says a contact is coming soon.",
 
   "supportForm": {
@@ -34,7 +34,7 @@
 
   "privacy": {
     "status": "final",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-08",
     "_note": "Keep 'draft' until the policy has had its final review. While it is 'draft' the page shows a review banner and asks search engines not to index it. Set to 'final' and fill lastUpdated (e.g. 2026-11-01) when approved."
   }
 }
